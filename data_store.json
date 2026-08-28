@@ -1,0 +1,117 @@
+{
+  "last_visit": "2026-08-25T10:00:00",
+  "documents": [
+    {
+      "id": "doc_1",
+      "filename": "Midterm_Exam_Schedule_Fall2026.pdf",
+      "upload_date": "2026-08-26 09:30",
+      "category": "Exam Schedule",
+      "summary": "Official Midterm Examination dates and seating arrangements for Semester 5 Computer Science & IT students.",
+      "text": "\n            METROPOLITAN UNIVERSITY - DEPARTMENT OF COMPUTER SCIENCE\n            FALL 2026 MIDTERM EXAMINATION NOTICE\n            Date of Issue: August 26, 2026\n            \n            All B.Tech CS/IT 3rd Year students are hereby notified that Midterm Exams are scheduled as below:\n            - CS301 Database Systems: Sept 5, 2026 at 10:00 AM in Hall A\n            - CS302 Operating Systems: Sept 7, 2026 at 02:00 PM in Hall B\n            - CS303 Artificial Intelligence: Sept 10, 2026 at 10:00 AM in Lab 3\n            - CS304 Computer Networks: Sept 12, 2026 at 02:00 PM in Hall A\n            \n            Important Guidelines:\n            1. Carry College ID card to all exam halls.\n            2. Minimum attendance requirement of 75% is strictly enforced.\n            3. Admit cards can be downloaded from student portal starting Sept 1, 2026.\n            "
+    },
+    {
+      "id": "doc_2",
+      "filename": "CS303_AI_Project_Assignment_1.pdf",
+      "upload_date": "2026-08-27 14:15",
+      "category": "Assignment",
+      "summary": "Guidelines and submission requirements for AI Project 1: Machine Learning Classifier.",
+      "text": "\n            DEPARTMENT OF COMPUTER SCIENCE - CS303 ARTIFICIAL INTELLIGENCE\n            ASSIGNMENT 1: ML Model Building & Evaluation\n            Issued Date: August 27, 2026\n            Submission Deadline: September 4, 2026 by 11:59 PM (GitHub / LMS portal)\n            \n            Task Overview:\n            Implement a random forest classifier on the provided dataset and achieve >85% accuracy.\n            Submit a 4-page PDF report along with Jupyter notebook link.\n            Late submission penalty: 10% mark deduction per day late.\n            Viva date: September 6, 2026 during lab session.\n            "
+    },
+    {
+      "id": "doc_3",
+      "filename": "Annual_TechSymposium_Hackathon_2026.pdf",
+      "upload_date": "2026-08-28 08:00",
+      "category": "Announcement",
+      "summary": "Invitation for InnovateX 2026 Annual Hackathon with $5,000 prize pool.",
+      "text": "\n            CAMPUS EVENT ANNOUNCEMENT - INNOVATEX 2026 HACKATHON\n            Date: August 28, 2026\n            \n            The Innovation Cell announces InnovateX 2026 36-hour hackathon!\n            Registration Deadline: September 2, 2026\n            Event Date: September 15 - September 16, 2026\n            Venue: Student Activity Center (SAC Auditorium)\n            Prize Pool: $5,000 + Internship opportunities at top tech firms!\n            Team size: 2 to 4 students per team.\n            Register online at campus-hack.edu/innovatex2026.\n            "
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_1",
+      "title": "CS303 AI Assignment 1 Submission",
+      "date": "2026-09-04",
+      "time": "23:59",
+      "category": "Assignment",
+      "priority": "High",
+      "source_doc": "CS303_AI_Project_Assignment_1.pdf",
+      "description": "Submit 4-page report and Jupyter notebook link on LMS."
+    },
+    {
+      "id": "evt_2",
+      "title": "CS301 Database Systems Midterm",
+      "date": "2026-09-05",
+      "time": "10:00",
+      "category": "Exam",
+      "priority": "High",
+      "source_doc": "Midterm_Exam_Schedule_Fall2026.pdf",
+      "description": "Midterm Exam at Hall A. Bring College ID."
+    },
+    {
+      "id": "evt_3",
+      "title": "CS303 AI Project Viva",
+      "date": "2026-09-06",
+      "time": "11:00",
+      "category": "Exam",
+      "priority": "Medium",
+      "source_doc": "CS303_AI_Project_Assignment_1.pdf",
+      "description": "Lab session viva presentation."
+    },
+    {
+      "id": "evt_4",
+      "title": "CS302 Operating Systems Midterm",
+      "date": "2026-09-07",
+      "time": "14:00",
+      "category": "Exam",
+      "priority": "High",
+      "source_doc": "Midterm_Exam_Schedule_Fall2026.pdf",
+      "description": "Midterm Exam at Hall B."
+    },
+    {
+      "id": "evt_5",
+      "title": "CS303 AI Midterm Exam",
+      "date": "2026-09-10",
+      "time": "10:00",
+      "category": "Exam",
+      "priority": "High",
+      "source_doc": "Midterm_Exam_Schedule_Fall2026.pdf",
+      "description": "Midterm Exam at Lab 3."
+    },
+    {
+      "id": "evt_6",
+      "title": "InnovateX Hackathon Registration Deadline",
+      "date": "2026-09-02",
+      "time": "23:59",
+      "category": "Event",
+      "priority": "Medium",
+      "source_doc": "Annual_TechSymposium_Hackathon_2026.pdf",
+      "description": "Last date to register teams for InnovateX 2026 hackathon."
+    }
+  ],
+  "updates": [
+    {
+      "id": "upd_1",
+      "title": "InnovateX Hackathon Announced!",
+      "timestamp": "2026-08-28 08:00",
+      "category": "Announcement",
+      "doc_name": "Annual_TechSymposium_Hackathon_2026.pdf",
+      "summary": "36-hr Hackathon with $5,000 cash prizes announced. Reg deadline Sept 2."
+    },
+    {
+      "id": "upd_2",
+      "title": "CS303 AI Assignment 1 Released",
+      "timestamp": "2026-08-27 14:15",
+      "category": "Assignment",
+      "doc_name": "CS303_AI_Project_Assignment_1.pdf",
+      "summary": "ML classifier project deadline set for Sept 4."
+    },
+    {
+      "id": "upd_3",
+      "title": "Midterm Exam Dates Published",
+      "timestamp": "2026-08-26 09:30",
+      "category": "Exam Schedule",
+      "doc_name": "Midterm_Exam_Schedule_Fall2026.pdf",
+      "summary": "Fall 2026 exams scheduled from Sept 5 to Sept 12."
+    }
+  ]
+}

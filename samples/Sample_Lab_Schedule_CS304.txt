@@ -1,0 +1,7 @@
+DEPARTMENT OF COMPUTER SCIENCE - NETWORK LAB SCHEDULE
+        CS304 Computer Networks Practical Examinations
+        Issued: August 27, 2026
+        
+        Batch A Practical Exam: September 8, 2026 at 09:30 AM (Lab 1)
+        Batch B Practical Exam: September 8, 2026 at 02:00 PM (Lab 2)
+        Submission of signed lab manual mandatory on exam date!
